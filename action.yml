@@ -3,6 +3,7 @@ description: 'Tries to find a comment and updates it if found, if not creates it
 branding:
   icon: 'message-square'
   color: 'gray-dark'
+
 inputs:
   token:
     description: 'GITHUB_TOKEN or a repo scoped PAT.'
@@ -32,6 +33,7 @@ inputs:
     description: 'A comma separated list of reactions to add to the comment (+1, -1, laugh, confused, heart, hooray, rocket, eyes).'
     required: false
     default: ''
+
 runs:
   using: "composite"
   steps:
