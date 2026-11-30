@@ -3,6 +3,7 @@ description: 'Tries to find a comment and updates it if found, if not creates it
 branding:
   icon: 'message-square'
   color: 'gray-dark'
+
 inputs:
   token:
     description: 'GITHUB_TOKEN or a repo scoped PAT.'
@@ -55,6 +56,7 @@ inputs:
     description: 'The mode when updating comment reactions, replace or append.'
     required: false
     default: 'append'
+
 runs:
   using: "composite"
   steps:
